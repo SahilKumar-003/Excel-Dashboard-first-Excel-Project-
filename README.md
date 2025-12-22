@@ -26,21 +26,21 @@ The dashboard uses data from the Input Report sheet.
 
 Key Data Fields:
 
-Year – Sales year (e.g., 2024)
+•	Year – Sales year (e.g., 2024)
 
-Salesperson – Name/ID of the salesperson
+•	Salesperson – Name/ID of the salesperson
 
-Customer ID – Unique identifier for customers
+•	Customer ID – Unique identifier for customers
 
-Customer – Customer name
+•	Customer – Customer name
 
-Product – Product name
+•	Product – Product name
 
-Amount – Sales amount (revenue)
+•	Amount – Sales amount (revenue)
 
-Offers – Number of offers made
+•	Offers – Number of offers made
 
-Orders – Number of orders placed
+•	Orders – Number of orders placed
 
 This data acts as the single source of truth for all calculations and visualizations.
 
