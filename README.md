@@ -7,19 +7,20 @@ The Sales Performance Dashboard is designed to provide a consolidated and intera
 
 The dashboard is built using Microsoft Excel and is powered by structured input data containing sales transactions, customers, products, and salespersons.
 
-## 2. Objective of the Dashboard
+##  Objective of the Dashboard
 
-The main objectives of this dashboard are:
+•	The main objectives of this dashboard are:
 
-To monitor overall sales performance
+•	To monitor overall sales performance
 
-To track key performance indicators (KPIs)
+•	To track key performance indicators (KPIs)
 
-To analyze sales trends by year, salesperson, customer, and product
+•	To analyze sales trends by year, salesperson, customer, and product
 
-To support strategic and operational decision-making
+•	To support strategic and operational decision-making
 
-## 3. Data Source Description
+
+##  Data Source Description
 
 The dashboard uses data from the Input Report sheet.
 
@@ -43,7 +44,7 @@ Orders – Number of orders placed
 
 This data acts as the single source of truth for all calculations and visualizations.
 
-## 4. Key Performance Indicators (KPIs)
+##  Key Performance Indicators (KPIs)
 
 The dashboard highlights the following KPIs to measure business performance:
 
