@@ -49,7 +49,7 @@ This data acts as the single source of truth for all calculations and visualizat
 
 ##  Key Performance Indicators (KPIs)
 
-The dashboard highlights the following KPIs to measure business performance:
+The dashboard highlights the following KPIs to measure business performance: - <a href ="https://github.com/SahilKumar-003/Excel-Dashboard-first-Excel-Project-/blob/main/Analysis_Excel.png">view dashboard</a>
 
 •	Total Sales Amount 
 
