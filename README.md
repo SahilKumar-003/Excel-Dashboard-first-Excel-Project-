@@ -1,7 +1,7 @@
 # Sales Performance and Growth Analysis
 
 
-## 1. Project Overview
+##  Project Overview
 
 The Sales Performance Dashboard is designed to provide a consolidated and interactive view of business sales data. It helps management and stakeholders quickly analyze performance, track key metrics (KPIs), and make data-driven decisions.
 
